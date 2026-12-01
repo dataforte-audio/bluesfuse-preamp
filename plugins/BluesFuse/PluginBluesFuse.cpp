@@ -64,7 +64,7 @@ protected:
                "clipper, dual-gang volume and 2-band Baxandall EQ.";
     }
     const char* getMaker() const override { return "Dataforte"; }
-    const char* getHomePage() const override { return "https://github.com/tristantarrant/bluesfuse-preamp"; }
+    const char* getHomePage() const override { return "https://github.com/dataforte-audio/bluesfuse-preamp"; }
     const char* getLicense() const override { return "GPL-2.0-or-later"; }
     uint32_t getVersion() const override { return d_version(1, 1, 0); }
     int64_t getUniqueId() const override { return d_cconst('D', 'b', 'F', 's'); }
