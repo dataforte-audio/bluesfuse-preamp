@@ -168,8 +168,12 @@ static bool write_modgui_text(const std::string& dir)
     css += ".bf-pedal { position: relative; width: " + px(W) + "; height: " + px(H) +
            "; background-image: url(/resources/pedal.png{{{ns}}}); background-size: " +
            px(W) + " " + px(H) + "; background-repeat: no-repeat; }\n";
+    // z-index: mod-ui lays an invisible .mod-drag-handle over the whole pedal
+    // with z-index 20 (html/css/pedals.css), so a control without a z-index
+    // never receives clicks or wheel events - only the footswitch, which mod-ui
+    // gives z-index 20 and a later place in the DOM. 30 puts ours above it.
     css += ".bf-pedal .bf-knob, .bf-pedal .bf-mid, .bf-pedal .bf-comp, .bf-pedal .bf-model,"
-           " .bf-pedal .bf-led, .bf-pedal .bf-foot { position: absolute; cursor: pointer; }\n";
+           " .bf-pedal .bf-led, .bf-pedal .bf-foot { position: absolute; cursor: pointer; z-index: 30; }\n";
     for (const Knob& k : knobs)
         css += std::string(".bf-pedal .bf-") + k.sym + " { " + place(k.x, k.y, KNOB_BOX) + " " +
                film("knob.png", KNOB_FRAMES, KNOB_BOX) + " }\n";
@@ -179,9 +183,13 @@ static bool write_modgui_text(const std::string& dir)
            film("comp.png", 3, COMP_BOX) + " }\n";
     css += ".bf-pedal .bf-model { " + place(MODEL_X, MODEL_Y, MODEL_BOX) + " " +
            film("switch.png", 2, MODEL_BOX) + " }\n";
-    css += ".bf-pedal .bf-led { " + place(LED_X, LED_Y, LED_BOX) + " " +
-           film("led.png", 2, LED_BOX) + " }\n";
-    css += ".bf-pedal .bf-led.on { background-position: -" + px(LED_BOX) + " 0px; }\n";
+    css += ".mod-pedal.bf-pedal .bf-led { " + place(LED_X, LED_Y, LED_BOX) + " " +
+           film("led.png", 2, LED_BOX) + " background-position: 0px 0px; }\n";
+    // the bypass light: mod-ui styles every .mod-light.on/.off with its own
+    // 32x32 red-light images (.mod-pedal .mod-light.on/.off in pedals.css),
+    // which would replace our 2-frame strip and stretch/crop it. Out-specify it.
+    css += ".mod-pedal.bf-pedal .bf-led.off { background-position: 0px 0px; }\n";
+    css += ".mod-pedal.bf-pedal .bf-led.on { background-position: -" + px(LED_BOX) + " 0px; }\n";
     css += ".bf-pedal .bf-foot { " + place(FOOT_X, FOOT_Y, FOOT_BOX) + " border-radius: 50%; }\n";
     css += ".bf-pedal .mod-pedal-input, .bf-pedal .mod-pedal-output { top: " + px(215) + "; }\n";
 
