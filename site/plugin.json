@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dataforte-audio/site-spec/v1/plugin.schema.json",
+  "schema_version": 1,
+  "id": "bluesfuse",
+  "name": "BluesFuse Preamp",
+  "tagline": "The Xotic BB Preamp, in all five traced versions",
+  "categories": [
+    "overdrive"
+  ],
+  "tags": [
+    "bb-preamp",
+    "tube-screamer",
+    "bass",
+    "andy-timmons"
+  ],
+  "features": [
+    "Five traced variants in one plugin: BB 1.5, BB-AT, Comp, MB and Bass",
+    "Clipper solved per sample, with the 4558's rails as a smooth limiter",
+    "TREBLE and BASS from a solved tone stack, not a fitted curve",
+    "LV2 with modgui, VST3, CLAP and a standalone JACK app"
+  ],
+  "based_on": {
+    "circuit": "BB Preamp",
+    "maker": "Xotic",
+    "note": "Covering the five variants traced by Aion FX in 2021; the name is used only to say what is modelled."
+  },
+  "status": "stable",
+  "hero": "images/hero.png",
+  "hero_alt": "BluesFuse Preamp at its default settings",
+  "gallery": [],
+  "demos": [],
+  "presets_file": "presets.json",
+  "attribution": [
+    {
+      "name": "DPF",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/DISTRHO/DPF"
+    },
+    {
+      "name": "Faust",
+      "license": "GPL-2.0-or-later",
+      "url": "https://faust.grame.fr"
+    }
+  ],
+  "links": {}
+}

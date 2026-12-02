@@ -1,0 +1,107 @@
+[
+  {
+    "name": "1.5 (current circuit)",
+    "values": {
+      "gain": 5,
+      "volume": 5,
+      "treble": 5,
+      "bass": 5,
+      "mid": 2,
+      "comp": 2,
+      "model": 0
+    },
+    "source": "Aion FX trace of the BB 1.5 (2021)"
+  },
+  {
+    "name": "AT (pre-2007, one diode)",
+    "values": {
+      "gain": 5,
+      "volume": 5,
+      "treble": 5,
+      "bass": 5,
+      "mid": 2,
+      "comp": 0,
+      "model": 0
+    },
+    "source": "Aion FX trace of the BB-AT"
+  },
+  {
+    "name": "Bass model",
+    "values": {
+      "gain": 5,
+      "volume": 5,
+      "treble": 5,
+      "bass": 5,
+      "mid": 2,
+      "comp": 2,
+      "model": 1
+    },
+    "source": "Aion FX trace of the Bass BB component set"
+  },
+  {
+    "name": "Comp: no compression",
+    "values": {
+      "gain": 5,
+      "volume": 5,
+      "treble": 5,
+      "bass": 5,
+      "mid": 2,
+      "comp": 1,
+      "model": 0
+    },
+    "source": "Custom Shop Comp switch, diodes lifted"
+  },
+  {
+    "name": "MB: mids up",
+    "values": {
+      "gain": 5,
+      "volume": 5,
+      "treble": 5,
+      "bass": 5,
+      "mid": 6,
+      "comp": 2,
+      "model": 0
+    },
+    "source": "Custom Shop MB restored MID control"
+  },
+  {
+    "name": "Andy Timmons (AT manual setting)",
+    "values": {
+      "gain": 5,
+      "volume": 2.3,
+      "treble": 4,
+      "bass": 7,
+      "mid": 2,
+      "comp": 0,
+      "model": 0
+    },
+    "artist": "Andy Timmons",
+    "source": "the setting pictured in Timmons' BB-AT owner's manual"
+  },
+  {
+    "name": "Bass: SVT Overdrive (Xotic factory sample)",
+    "values": {
+      "gain": 5,
+      "volume": 5,
+      "treble": 6,
+      "bass": 8.5,
+      "mid": 2,
+      "comp": 2,
+      "model": 1
+    },
+    "source": "Xotic Bass v1.5 manual, factory Sample Settings"
+  },
+  {
+    "name": "Bass: Flip-Top Clean (Xotic factory sample)",
+    "values": {
+      "gain": 2,
+      "volume": 6,
+      "treble": 5,
+      "bass": 6.5,
+      "mid": 2,
+      "comp": 2,
+      "model": 1
+    },
+    "source": "Xotic Bass v1.5 manual, factory Sample Settings"
+  }
+]
