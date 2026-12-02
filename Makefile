@@ -156,7 +156,8 @@ test-ui: ttl
 	  resize:480x900 size:480x900 shot:$(UI_SHOTS)/480x900.png \
 	  drag:68.75,182.5,40 expect:3\<3.5 \
 	  resize:600x400 shot:$(UI_SHOTS)/600x400-letterbox.png \
-	  click:120,371.25 expect:9=0
+	  click:120,371.25 expect:9=0 \
+	  program:0,1 shot:$(UI_SHOTS)/preset.png
 
 # Renders the modgui in headless Chrome at the default values and checks
 # every control against the cairo artwork (needs google-chrome + PIL).
